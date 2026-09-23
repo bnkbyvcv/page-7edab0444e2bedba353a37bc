@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0a5adfbedfb4ac5a85c4ec2e",
+  "owner": "bnkbyvcv",
+  "repo": "page-7edab0444e2bedba353a37bc",
+  "title": "八戒机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7edab0444e2bedba353a37bc",
+      "a": "八戒机场",
+      "b": "机场官网线路发布页",
+      "entity": "八戒机场",
+      "brand": "八戒机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "594a930d783cf66a3d4b8af53a08dee2b1a18a7d9aa9d295f810de40d5a29636",
+      "content": {
+        "primary_entity": "八戒机场",
+        "keyword1": "八戒机场",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据常用设备选择客户端，Windows、macOS、Android、iOS 与路由器系统均有对应方案。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后按照客户端文档导入订阅，即可开始使用八戒机场。",
+          "AI_CLOSING_TITLE": "配置订阅轻松上手",
+          "AI_DESCRIPTION": "，八戒机场提供基础版、旗舰版与团队版三档套餐，分别对应每月 100GB、300GB 和 1000GB 流量，以及 3 台、5 台、20 台设备同时在线。旗舰版额外提供 IPLC 专线游戏加速优化与 7x24 优先工单支持，团队版包含 VIP 专属高带宽节点与企业定制路由。按年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，可依据设备数量与月度流量选择合适方案。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，适合手机与电脑组合使用；更多设备可选旗舰版 5 台或团队版 20 台。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，根据日常流量消耗选择即可。",
+          "AI_FAQ_ANSWER_3": "支持，按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，折算下来更划算。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用场景。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入订阅链接即可完成配置，具体步骤可参考各平台客户端文档说明。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "八戒机场一个账号可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "套餐可以按年付费吗？",
+          "AI_FAQ_QUESTION_4": "哪个套餐适合游戏加速？",
+          "AI_FAQ_QUESTION_5": "怎么在客户端导入订阅？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与使用周期三个角度挑选套餐，匹配自己的实际场景。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按需选择同时在线设备数量。",
+          "AI_FEATURE_TEXT_2": "每月 100GB 到 1000GB 流量跨度，轻度浏览与重度使用都能覆盖。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付更省，基础版年付 ¥150 起，适合长期稳定使用。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "流量档位清晰",
+          "AI_FEATURE_TITLE_3": "月付年付可选",
+          "AI_GUIDE_INTRO": "从选择套餐到完成订阅配置，三步即可开始使用八戒机场。",
+          "AI_GUIDE_TITLE": "使用指引",
+          "AI_HERO_INTRO": "八戒机场提供基础版、旗舰版与团队版三档海外加速套餐，覆盖每月 100GB 至 1000GB 流量与 3 至 20 台设备同时在线，旗舰版含 IPLC 专线游戏加速优化，按年付更划算，满足不同规模的网络加速需求。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖多种设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "设备数量灵活匹配",
+          "AI_HIGHLIGHT_3": "年付方案更划算",
+          "AI_PLANS_INTRO": "基础版每月 100GB、支持 3 台设备，¥15/月；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线优化，¥35/月；团队版每月 1000GB、支持 20 台设备，¥85/月。按年付分别 ¥150、¥350、¥850，可根据设备数量与流量需求对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数量与每月流量需求，在基础版、旗舰版和团队版中选定合适的套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端适配要求，查看对应平台的配置说明。",
+          "AI_STEP_TEXT_3": "按照客户端文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "八戒机场套餐与配置"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rxathz.cn",
+    "host": "rxathz.cn"
+  },
+  "file_hashes": {
+    "index.html": "e0dfe94bc7f045465b2f99c43c5a2c438c5a042ed642bf54b348890b81d1827b",
+    "sitemap.xml": "102c3f21c13ed485a99da5dcb68cc6b4ae5be9fb2ceb7ca0abec02f461f11281",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6dbb99cf4675b7681f4e3cae0d791e28f38821f3c34f8403d407bd734d273cc0",
+    "robots.txt": "6c469aae3fdf267e9ee6f15a722254e400430be521f44717b845ec119d9f17a3",
+    "b742a310c0230fc7dae67cd25c6a1c83.txt": "9d2212f6523b1f787ff48490446736f84f00c9f599e53d36d7041d18a1997b5d"
+  },
+  "revision": "c00a33a381199e6f7fb5be006658d707e0c0d27b4975454299355ecdb1f14b72"
+}
